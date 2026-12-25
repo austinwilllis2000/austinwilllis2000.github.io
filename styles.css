@@ -25,7 +25,7 @@ nav ul,footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;
 .button:hover{background:var(--deep)}
 #projects{scroll-margin-top:1rem}
 #projects>h2,.more>h2,.contact h2{font-size:clamp(1.75rem,3.5vw,2.5rem)}
-.note{max-width:40rem;color:var(--muted);margin:1rem 0 0}
+.note{max-width:40rem;color:var(--muted);margin:1rem 0 0}.project+.note{margin-top:2.5rem}
 .work{display:grid;gap:2.5rem clamp(2rem,5vw,4.5rem);grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));padding-block:2.5rem clamp(3.5rem,8vw,6rem)}
 .work article{border-top:2px solid var(--green);padding-top:1.25rem}
 .work h3{font-size:1.35rem;margin-bottom:.75rem}
