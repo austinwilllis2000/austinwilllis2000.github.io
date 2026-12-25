@@ -24,7 +24,11 @@ nav ul,footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;
 .button{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:.7rem 1.3rem;border-radius:6px}
 .button:hover{background:var(--deep)}
 #projects{scroll-margin-top:1rem}
-#projects>h2,.contact h2{font-size:1.75rem}
+#projects>h2,.more>h2,.contact h2{font-size:clamp(1.75rem,3.5vw,2.5rem)}
+.note{max-width:40rem;color:var(--muted);margin:1rem 0 0}
+.work{display:grid;gap:2.5rem clamp(2rem,5vw,4.5rem);grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));padding-block:2.5rem clamp(3.5rem,8vw,6rem)}
+.work article{border-top:2px solid var(--green);padding-top:1.25rem}
+.work h3{font-size:1.35rem;margin-bottom:.75rem}
 .project{display:grid;gap:2rem clamp(2rem,5vw,4.5rem);padding-block:clamp(2.5rem,6vw,4.5rem);border-bottom:1px solid var(--line)}
 .project h3{font-size:clamp(1.6rem,3.2vw,2.25rem);margin-bottom:1.1rem}
 .words{max-width:34rem}
