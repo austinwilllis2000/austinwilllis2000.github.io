@@ -1,0 +1,72 @@
+/* A block wall, painted like the classrooms HXP builds: flat enamel colors, mortar gaps, sign lettering. */
+:root{color-scheme:light;--ink:#141a33;--blue:#1b3f9c;--deep:#142f78;--yellow:#f6b92b;--red:#b92d25;--green:#25701a;--sky:#a5d3ec;--plaster:#f4f5f2;--mortar:#c9cdcb;--brown:#35170f;--gap:clamp(6px,.7vw,10px);--pad:clamp(1.1rem,3vw,2.75rem)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--mortar);color:var(--ink);font:1.0625rem/1.55 "Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}figure{margin:0}img,svg{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+[tabindex="-1"]:focus{outline:0;box-shadow:none}
+.vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.skip{position:absolute;left:1rem;top:-5rem;background:#fff;color:var(--ink);padding:.7rem 1rem;z-index:3}.skip:focus{top:1rem}
+.top{background:var(--deep);color:#fff}
+.top nav{display:flex;flex-wrap:wrap;gap:0 1.75rem;padding:.55rem var(--pad)}
+.top a{padding:.5rem 0;text-decoration:none;font-weight:600}.top a:first-child{margin-right:auto}.top a:hover{text-decoration:underline;text-decoration-color:var(--yellow)}
+.btn{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:700;text-decoration:none;padding:.8rem 1.4rem}.btn:hover{background:#fff}
+/* hero */
+.hero{background:var(--deep);color:#fff}
+.wall{width:100%;height:auto}.bg rect,.cover rect{fill:var(--blue)}.cover rect{opacity:0}.lift{fill:#fff2d6;opacity:.3}
+.say{display:grid;gap:1.25rem clamp(2rem,5vw,5rem);padding:clamp(1.75rem,4vw,3.25rem) var(--pad) clamp(2.5rem,5vw,4.25rem)}
+.big{font:400 clamp(1.45rem,2.9vw,2.5rem)/1.18 "Dela Gothic One","Arial Black",sans-serif;text-wrap:balance}
+.say div p:first-child{font-size:1.15rem;max-width:34em}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;margin-top:1.4rem}.actions a:not(.btn){font-weight:600;padding:.4rem 0}
+/* impact report */
+.impact{display:grid;gap:var(--gap);padding:var(--gap);background:var(--mortar);scroll-margin-top:0}
+.lead,.nums,.chart{padding:clamp(1.4rem,3vw,2.75rem)}
+.lead{background:var(--yellow)}.lead h2{font-size:clamp(2.1rem,5vw,4.4rem);line-height:1.02}.lead p{font-size:1.15rem;margin:1.1rem 0 1.6rem;max-width:34em}.lead .btn{background:var(--ink);color:#fff}.lead .btn:hover{background:var(--blue)}
+.nums{background:var(--red);color:#fff;margin:0;display:grid;gap:1rem;align-content:space-between}
+.nums div{display:flex;flex-direction:column-reverse}.nums dd{margin:0;font:400 clamp(2rem,3.4vw,3.1rem)/1 "Dela Gothic One","Arial Black",sans-serif}.nums dt{font-weight:600}
+.chart{background:var(--plaster)}.chart svg{width:100%;height:auto;font-family:inherit}.chart figcaption{margin-top:.75rem;font-weight:600}
+.aside{background:var(--brown);color:#fff;padding:1.4rem var(--pad);font-size:1.1rem;font-weight:600}.aside{margin:0 var(--gap)}
+/* courses of blocks */
+.course>header{padding:clamp(3rem,7vw,5.5rem) var(--pad) clamp(1.25rem,2.5vw,2rem);display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:baseline;justify-content:space-between}
+.course h2,.more h2{font-size:clamp(2.1rem,6vw,5rem);line-height:1}.course>header p{font-weight:600;font-size:1.1rem}
+.laid{display:grid;gap:var(--gap);padding-inline:var(--gap)}
+.b{position:relative;min-width:0;overflow:hidden}
+article.b{display:flex;flex-direction:column;gap:1.35rem;justify-content:space-between;padding:clamp(1.25rem,2vw,1.9rem)}
+.b h3{font-size:clamp(1.3rem,1.75vw,1.75rem);margin-bottom:.65rem}.s6 h3,.s8 h3{font-size:clamp(1.5rem,2.7vw,2.6rem)}
+.tools{font-size:.95rem;font-weight:700;margin-top:.8rem}
+.art{width:100%;height:auto;max-height:15rem}.art text{font-family:"Dela Gothic One","Noto Sans Thai","Noto Sans Khmer","Khmer Sangam MN",sans-serif}
+.blue{background:var(--blue);color:#fff;--a:var(--yellow);--b:var(--blue)}
+.red{background:var(--red);color:#fff;--a:var(--yellow);--b:var(--red)}
+.green{background:var(--green);color:#fff;--a:var(--yellow);--b:var(--green)}
+.yellow{background:var(--yellow);color:var(--ink);--a:var(--red);--b:var(--yellow)}
+.sky{background:var(--sky);color:var(--ink);--a:var(--blue);--b:var(--sky)}
+.plaster{background:var(--plaster);color:var(--ink);--a:var(--red);--b:var(--plaster)}
+.photo{min-height:17rem;background:var(--ink)}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo figcaption{position:absolute;left:0;bottom:0;background:var(--ink);color:#fff;font-size:.9rem;font-weight:600;padding:.4rem .75rem}
+.art [lang|=zh]{font-family:"PingFang SC","Noto Sans SC",sans-serif;font-weight:700}
+/* own projects */
+.more{background:var(--plaster);margin-top:clamp(4rem,8vw,7rem);padding:clamp(3rem,7vw,5.5rem) var(--pad);border-bottom:clamp(2rem,5vw,4rem) solid var(--brown)}
+.more h2{margin-bottom:clamp(2rem,4vw,3.5rem)}
+.more .project{display:grid;gap:1.5rem clamp(2rem,5vw,5rem);padding-block:clamp(2rem,4vw,3.25rem);border-top:6px solid var(--ink)}
+.more h3{font-size:clamp(1.5rem,2.7vw,2.4rem);margin-bottom:1rem}.more .words p{max-width:36em}.more .words p+p{margin-top:.9rem}
+.more figure svg,.more figure img{width:100%;height:auto;font-family:inherit}.more figure{max-width:34rem}.more figcaption{font-size:.95rem;margin-top:.8rem}
+.more img.pixel{width:200px;image-rendering:pixelated}
+/* end wall */
+.end{background:var(--yellow);display:grid}.end img{width:100%;height:100%;object-fit:cover;min-height:18rem}
+.end div{padding:clamp(2rem,5vw,4.5rem) var(--pad)}.end h2{font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.02;margin-bottom:1.2rem}
+.end p{font-size:1.15rem;font-weight:600}.end p a{display:inline-block;padding:.35rem 0;margin-right:1.1rem}.end .credit{font-size:1rem;font-weight:400;margin-top:1.5rem;max-width:32em}
+@media(min-width:44rem) and (max-width:67.99rem){.laid{grid-template-columns:1fr 1fr}.s6,.s8{grid-column:1/-1}.photo.s8{min-height:22rem}.laid{grid-auto-flow:dense}}
+@media(min-width:44rem){.nums{grid-template-columns:repeat(4,auto)}.impact{grid-template-columns:1fr 1fr}.lead,.nums{grid-column:1/-1}.chart{grid-column:1/-1}.more .project{grid-template-columns:1fr 1fr;align-items:center}.end{grid-template-columns:1.2fr 1fr}}
+@media(min-width:60rem){.say{grid-template-columns:1.15fr 1fr}}
+@media(min-width:68rem){.laid{grid-template-columns:repeat(12,minmax(0,1fr))}.s3{grid-column:span 3}.s4{grid-column:span 4}.s5{grid-column:span 5}.s6{grid-column:span 6}.s8{grid-column:span 8}
+.impact{grid-template-columns:repeat(12,minmax(0,1fr))}.lead{grid-column:span 8}.nums{grid-column:span 4;grid-template-columns:1fr}.one{grid-column:span 5}.two{grid-column:span 3}.chart{grid-column:span 4;align-self:stretch}.impact .photo{min-height:24rem}}
+@media(max-width:43.99rem){.top nav{gap:0 1.1rem}.top a:first-child{width:100%;display:none}.nums{grid-template-columns:1.35fr 1fr}.nums dd{font-size:clamp(1.3rem,6.6vw,1.75rem)}.chart{padding:1.25rem .9rem}}
+/* motion */
+@media(prefers-reduced-motion:no-preference){
+@keyframes lay{from{opacity:1}}.cover rect{animation:lay .18s linear backwards}
+.btn{transition:background-color .15s}
+@supports ((animation-timeline:view()) and (animation-range:entry)){@keyframes set{from{transform:translateY(46px)}}.laid .b{animation:set auto ease-out backwards;animation-timeline:view();animation-range:entry 0% entry 55%}.laid .b:nth-child(3n+2){animation-range:entry 8% entry 75%}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
