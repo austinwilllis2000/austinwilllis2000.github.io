@@ -46,14 +46,20 @@
 <article>
 <svg viewBox="0 0 320 170" role="img" aria-label="Illustration of a sign-up curve, solid so far and dashed where the model predicts"><path d="M20 26H300" class="cap"/><path d="M20 146C70 140 92 116 128 98S168 76 184 70V146Z" class="fill"/><path d="M20 146C70 140 92 116 128 98S168 76 184 70" class="ln"/><path d="M184 70C222 54 254 42 300 36" class="ln dash"/><circle cx="184" cy="70" r="7" class="dot"/><path d="M20 146H300" class="base"/></svg>
 <h3>How full will each trip get?</h3>
-<p>I built a model that predicts the final headcount for every HXP trip. It updates daily, compares against last year and flags trips at risk of running short.</p>
-<p class="tools">SQL, Hex, predictive modeling</p>
+<p>My model flags the HXP trips that may not fill while there’s still time to act. I compared XGBoost, a random forest and regression, then tested them on a season they hadn’t seen.</p>
+<p class="tools">Python, XGBoost, SQL, Snowflake</p>
 </article>
 <article>
-<svg viewBox="0 0 320 170" role="img" aria-label="By total violent crime New York City ranks 1st and Atlanta 11th. Per person, Atlanta ranks 1st and New York City 17th."><text x="92" y="16" text-anchor="end" class="ax">Total</text><text x="228" y="16" class="ax">Per person</text><path d="M104 36L216 150" class="ln grey"/><path d="M104 106L216 36" class="ln"/><circle cx="104" cy="36" r="6" class="gdot"/><circle cx="216" cy="150" r="6" class="gdot"/><circle cx="104" cy="106" r="6" class="dot"/><circle cx="216" cy="36" r="6" class="dot"/><text x="92" y="41" text-anchor="end">New York 1st</text><text x="92" y="111" text-anchor="end" class="hi">Atlanta 11th</text><text x="228" y="41" class="hi">1st</text><text x="228" y="155">17th</text></svg>
-<h3>The most crime isn’t the highest crime rate</h3>
-<p>I cleaned 41 years of police reports from 68 places. Adjust for population and New York falls from first to 17th, while Atlanta climbs to the top.</p>
-<p class="tools">R, tidyverse, Leaflet maps</p>
+<svg viewBox="0 0 320 170" role="img" aria-label="Illustration of a survey question with one answer picked and a progress bar"><rect x="70" y="8" width="180" height="154" rx="16" class="sheet"/><rect x="88" y="24" width="144" height="7" rx="3.5" class="track"/><rect x="88" y="24" width="92" height="7" rx="3.5" class="dot"/><rect x="88" y="46" width="120" height="9" rx="4.5" class="word"/><rect x="88" y="68" width="144" height="24" rx="8" class="opt"/><rect x="88" y="98" width="144" height="24" rx="8" class="opt on"/><rect x="88" y="128" width="144" height="24" rx="8" class="opt"/><circle cx="102" cy="80" r="5" class="ring"/><circle cx="102" cy="110" r="5" class="dot"/><circle cx="102" cy="140" r="5" class="ring"/><path d="M116 80h64M116 110h84M116 140h46" class="wl"/></svg>
+<h3>A survey tool built for HXP</h3>
+<p>I’m building survey software for our data team. Each person gets their own link, reminders skip anyone who has answered, and this year’s results line up with last year’s.</p>
+<p class="tools"><b>In progress.</b> TypeScript, Postgres, Claude Code</p>
+</article>
+<article>
+<img class="shot" src="img/feels-like.webp" width="1200" height="630" alt="A rainy Tokyo crossing at sunset in the game, with the caption: what tokyo must feel like" loading="lazy">
+<h3>Feels Like, a trip around the world</h3>
+<p>A 3D game that runs in the browser. It has 21 stops and 67 small challenges, from skiing in Hokkaido to finding your way out of a pyramid in Egypt.</p>
+<p class="tools"><b>In progress.</b> TypeScript, Three.js, Claude Code</p>
 </article>
 <article>
 <img class="cluck" src="img/cluck.png" width="1024" height="1024" alt="Cluck, a white pixel-art chicken" loading="lazy">
@@ -75,7 +81,7 @@
 </section>
 
 <section id="contact" class="wrap contact">
-<h2>Want to talk data, trips or chickens?</h2>
+<h2>Want to talk data, trips or games?</h2>
 <p><a class="pill" href="mailto:austin.jr.willis@gmail.com">Email me</a><a class="ghost" href="https://www.linkedin.com/in/austin-willis1">LinkedIn</a><a class="ghost" href="https://github.com/austinwilllis2000">GitHub</a></p>
 </section>
 </main>
