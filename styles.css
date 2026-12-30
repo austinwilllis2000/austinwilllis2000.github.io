@@ -58,6 +58,6 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:.4rem 1.5rem;margin:0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @page{margin:.5in .65in}
 @media print{.when{font-size:9.6pt}:root,body{background:#fff}body{font-size:9.6pt;line-height:1.34}.top,footer,.skip,.noprint{display:none}main{padding:0;max-width:none}.resume{padding:0;max-width:none}.rhead h1{font-size:24pt}.resume section{margin-top:9pt;padding-top:8pt}.resume h2{font-size:13pt;margin-bottom:5pt}.job{margin-bottom:8pt;break-inside:avoid}.job h3{font-size:11pt}.job ul{margin-top:2pt}.job li{margin-bottom:1pt}a{text-decoration:none}}
-/* screen only: painted to match the home page. Print and the PDF keep their own look. */
-@media screen{:root{--ink:#141a33;--muted:#4a5270;--line:#b9bfbd;--paper:#f4f5f2;--green:#1b3f9c;--deep:#142f78;font-family:"Hanken Grotesk",system-ui,sans-serif}
-.rhead h1,.resume h2{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;letter-spacing:0}header.top{max-width:none;background:#142f78;padding-block:.55rem}.top a{color:#fff}.button{border-radius:0;background:#f6b92b;color:#141a33}.button:hover{background:#141a33;color:#fff}.resume section{border-top:6px solid #141a33}}
+/* screen only: matches the home page. Print and the PDF keep their own look. */
+@media screen{:root{--ink:#121413;--muted:#565c59;--line:#dfe3e0;--paper:#f8f9f8;--green:#b34a14;--deep:#8f3a0e;font-family:"Geist",system-ui,sans-serif}
+body{-webkit-font-smoothing:antialiased}header.top,main,footer{max-width:74rem}h1,h2,h3{letter-spacing:-.035em}h1{font-weight:750}}
